@@ -1,24 +1,13 @@
-Dear You · 冬日来信 — Component licenses
+Winter Letter Studio · Standalone Tree Demo
 
-This is a mixed-license repository. No single permissive license is granted
-over the complete application, bundled artwork, or all incorporated code.
+This public repository contains only the generated static Christmas-tree demo:
+four themed tree pages, the README preview, and the GitHub Pages workflow. The
+retired card interface, card artwork, card assets, and card runtime are not
+part of the public demo.
 
-Third-party components retain their original copyrights and terms. See
-THIRD_PARTY_NOTICES.txt and the license files under third_party/.
-
-In particular, the Christmas Cards code and artwork are covered by the
-PolyForm Noncommercial License 1.0.0, including the required notice:
-  christmas-cards © 2026 dongliang
-
-The preserved Pink-Gold-Christmas-Tree snapshot and the supplied reference
-tree file did not include an independent license for the complete work.
-Their existing notices are retained; this repository does not grant any
-additional rights to those upstream portions.
-
-Original contributions made specifically for Dear You by SteinaGate are
-licensed under the MIT License below. This grant covers only those original
-contributions, not underlying or incorporated third-party portions, derived
-artwork, fonts, or compiled bundles as a whole.
+Original contributions made specifically for Winter Letter Studio are licensed
+under the MIT License below. Third-party components retain their own notices;
+see THIRD_PARTY_NOTICES.txt.
 
 MIT License (original contributions only)
 
