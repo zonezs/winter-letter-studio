@@ -11,7 +11,7 @@ Winter Letter Studio 是一个无需后端、打开即玩的圣诞树独立版 D
 | 雪松香槟 | [打开独立版](https://zonezs.github.io/winter-letter-studio/tree-evergreen.html) |
 | 莓果红金 | [打开独立版](https://zonezs.github.io/winter-letter-studio/tree-berry.html) |
 
-[![粉金光点动态预览](docs/demo-pink-gold.gif)](https://zonezs.github.io/winter-letter-studio/)
+[![粉金光点动态预览](docs/demo-tree-rose-gold.gif)](https://zonezs.github.io/winter-letter-studio/)
 
 每个版本都支持拖动旋转、暂停动画、移动端编辑、保存 PNG、导出可编辑 HTML，以及保存和导入场景样式 JSON。
 
