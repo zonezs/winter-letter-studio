@@ -2,6 +2,12 @@
 
 一个可以直接在浏览器打开的冬日来信试玩 Demo：编辑贺卡、定制圣诞树、预览赠送版，并导出可保存的文件。
 
+## 在线预览
+
+**[点击打开 GitHub Pages 在线 Demo](https://zonezs.github.io/LaoLiuAIStudio/)**
+
+也可以直接体验独立圣诞树页面：[打开 tree.html](https://zonezs.github.io/LaoLiuAIStudio/tree.html)
+
 ## 文件
 
 - `index.html`：完整编辑器，包含贺卡、圣诞树、照片和导出流程。
