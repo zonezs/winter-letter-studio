@@ -8,6 +8,8 @@
 
 也可以直接体验独立圣诞树页面：[打开 tree.html](https://zonezs.github.io/LaoLiuAIStudio/tree.html)
 
+[![粉金光点动态预览](docs/demo-pink-gold.gif)](https://zonezs.github.io/LaoLiuAIStudio/)
+
 ## 文件
 
 - `index.html`：完整编辑器，包含贺卡、圣诞树、照片和导出流程。
