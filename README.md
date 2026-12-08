@@ -21,6 +21,14 @@ Winter Letter Studio 是一个可以直接在浏览器打开的冬日来信 Demo
 - 功能反馈、Bug 和定制需求：前往 [GitHub Issues](https://github.com/zonezs/winter-letter-studio/issues)
 - 项目主页：[Winter Letter Studio](https://github.com/zonezs/winter-letter-studio)
 
+### AI Studio 联系方式
+
+扫码添加 AI Studio：
+
+<img src="docs/contact-ai-studio.jpg" alt="AI Studio 联系二维码" width="320">
+
+添加好友时请备注来意，例如：`Winter Letter Studio 定制`、`合作咨询`或`功能反馈`，方便及时处理。
+
 提交定制需求时，请写明目标设备、希望修改的文字或视觉、是否需要独立页面，以及期望的交付时间。请不要在 Issue 中上传真实姓名、联系方式、私人照片或其他敏感信息。
 
 ## 如何定制
