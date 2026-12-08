@@ -1,14 +1,14 @@
-# LaoLiuAIStudio · 冬日来信 Demo
+# Winter Letter Studio
 
-一个可以直接在浏览器打开的冬日来信试玩 Demo：编辑贺卡、定制圣诞树、预览赠送版，并导出可保存的文件。
+Winter Letter Studio 是一个可以直接在浏览器打开的冬日来信 Demo：编辑贺卡、定制圣诞树、预览赠送版，并导出可保存的文件。
 
 ## 在线预览
 
-**[点击打开 GitHub Pages 在线 Demo](https://zonezs.github.io/LaoLiuAIStudio/)**
+**[点击打开 GitHub Pages 在线 Demo](https://zonezs.github.io/winter-letter-studio/)**
 
-也可以直接体验独立圣诞树页面：[打开 tree.html](https://zonezs.github.io/LaoLiuAIStudio/tree.html)
+也可以直接体验独立圣诞树页面：[打开 tree.html](https://zonezs.github.io/winter-letter-studio/tree.html)
 
-[![粉金光点动态预览](docs/demo-pink-gold.gif)](https://zonezs.github.io/LaoLiuAIStudio/)
+[![粉金光点动态预览](docs/demo-pink-gold.gif)](https://zonezs.github.io/winter-letter-studio/)
 
 ## 文件
 
